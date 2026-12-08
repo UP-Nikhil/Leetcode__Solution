@@ -1,7 +1,7 @@
 //https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1
 public class MCM {
 
-    static int matrixMultiplication(int arr[]) {
+    public  int matrixMultiplication(int arr[]) {
 
         int n = arr.length;
 
